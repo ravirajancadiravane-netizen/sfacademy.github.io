@@ -1,0 +1,7 @@
+{
+  "name": "SF Academy of Excellence - Updated",
+  "description": "An innovative learning academy dedicated to developing confident, capable, and future-ready individuals.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
